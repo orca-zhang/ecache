@@ -3,7 +3,7 @@
 # 🦄 ecache
 <p align="center">
   <a href="#">
-    <img src="https://github.com/orca-zhang/ecache/raw/master/doc/logo.svg">
+    <img src="doc/logo.png" alt="ecache logo" width="560">
   </a>
 </p>
 
@@ -658,15 +658,6 @@ Gratitude to them who performed code review, errata, and valuable suggestions du
   </tr>
 </table>
 
-## Sponsors
-
-Support this project by becoming a sponsor. Your logo will show up here with a link to your website. [[Become a sponsor](https://opencollective.com/ecache#sponsor)]
-
-<a href="https://opencollective.com/ecache/sponsor/0/website" target="_blank"><img src="https://opencollective.com/ecache/sponsor/0/avatar.svg"></a>
-<a href="https://opencollective.com/ecache/sponsor/1/website" target="_blank"><img src="https://opencollective.com/ecache/sponsor/1/avatar.svg"></a>
-<a href="https://opencollective.com/ecache/sponsor/2/website" target="_blank"><img src="https://opencollective.com/ecache/sponsor/2/avatar.svg"></a>
-<a href="https://opencollective.com/ecache/sponsor/3/website" target="_blank"><img src="https://opencollective.com/ecache/sponsor/3/avatar.svg"></a>
-
 ## Contributors
 
 This project exists thanks to all the people who contribute.
@@ -675,8 +666,16 @@ Please give us a 💖 star 💖 to support us. Thank you.
 
 And thank you to all our backers! 🙏
 
-<a href="https://opencollective.com/ecache/backer/0/website?requireActive=false" target="_blank"><img src="https://opencollective.com/ecache/backer/0/avatar.svg?requireActive=false"></a>
-<a href="https://opencollective.com/ecache/backer/1/website?requireActive=false" target="_blank"><img src="https://opencollective.com/ecache/backer/1/avatar.svg?requireActive=false"></a>
-<a href="https://opencollective.com/ecache/backer/2/website?requireActive=false" target="_blank"><img src="https://opencollective.com/ecache/backer/2/avatar.svg?requireActive=false"></a>
-<a href="https://opencollective.com/ecache/backer/3/website?requireActive=false" target="_blank"><img src="https://opencollective.com/ecache/backer/3/avatar.svg?requireActive=false"></a>
-<a href="https://opencollective.com/ecache#backers" target="_blank"><img src="https://opencollective.com/ecache/contributors.svg?width=890" /></a>
+## Citation
+
+If you use `ecache` or `ecache2` in your research or engineering benchmarks, please cite:
+
+```bibtex
+@misc{zhang2026ecache,
+  title     = {ECache and ECache2: Minimalist Slab-Indexed Concurrent LRU-2 Caching for Low-GC Go Services},
+  author    = {Zhang, Wei},
+  year      = {2026},
+  publisher = {Zenodo},
+  url       = {https://github.com/orca-zhang/ecache}
+}
+```

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "ECache and ECache2: Minimalist Slab-Indexed Concurrent LRU-2 Caching for Low-GC Go Services"
+message: "If you use ecache or ecache2 in your research or engineering benchmarks, please cite this work."
+type: software
+authors:
+  - family-names: "Zhang"
+    given-names: "Wei"
+repository-code: "https://github.com/orca-zhang/ecache"
+license: MIT
+year: 2026
