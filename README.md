@@ -29,6 +29,9 @@
   <a href="https://benchplus.github.io/gocache/dev/bench/" alt="continuous benchmark">
     <img src="https://img.shields.io/badge/benchmark-click--me-brightgreen.svg?style=flat"/>
   </a>
+  <a href="https://doi.org/10.5281/zenodo.25839107" alt="Zenodo DOI">
+    <img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25839107-059669.svg?style=flat"/>
+  </a>
 </p>
 <p align="center">一款极简设计、高性能、并发安全、支持分布式一致性的轻量级内存缓存</p>
 
@@ -674,6 +677,7 @@ dist.OnDel("user", "uid1") // user是池子名称，uid1是要删除的key
   author    = {Zhang, Wei},
   year      = {2026},
   publisher = {Zenodo},
-  url       = {https://github.com/orca-zhang/ecache}
+  doi       = {10.5281/zenodo.25839107},
+  url       = {https://doi.org/10.5281/zenodo.25839107}
 }
 ```

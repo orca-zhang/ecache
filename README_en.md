@@ -29,6 +29,9 @@
   <a href="https://benchplus.github.io/gocache/dev/bench/" alt="continuous benchmark">
     <img src="https://img.shields.io/badge/benchmark-click--me-brightgreen.svg?style=flat"/>
   </a>
+  <a href="https://doi.org/10.5281/zenodo.25839107" alt="Zenodo DOI">
+    <img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25839107-059669.svg?style=flat"/>
+  </a>
 </p>
 <p align="center">Extremely easy, ultra fast, concurrency-safe and support distributed consistency.</p>
 
@@ -676,6 +679,7 @@ If you use `ecache` or `ecache2` in your research or engineering benchmarks, ple
   author    = {Zhang, Wei},
   year      = {2026},
   publisher = {Zenodo},
-  url       = {https://github.com/orca-zhang/ecache}
+  doi       = {10.5281/zenodo.25839107},
+  url       = {https://doi.org/10.5281/zenodo.25839107}
 }
 ```

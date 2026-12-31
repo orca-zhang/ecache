@@ -5,6 +5,8 @@ type: software
 authors:
   - family-names: "Zhang"
     given-names: "Wei"
+doi: "10.5281/zenodo.25839107"
+url: "https://doi.org/10.5281/zenodo.25839107"
 repository-code: "https://github.com/orca-zhang/ecache"
 license: MIT
 year: 2026
